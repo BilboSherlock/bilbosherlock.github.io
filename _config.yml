@@ -1,0 +1,11 @@
+title: Billy Sherlock | Creative Portfolio
+description: Worldbuilder, Game Master, Magician, and Theater Maker.
+theme: jekyll-theme-minimal # You can change this to jekyll-theme-architect or others later
+
+# Nav Bar
+header_pages:
+  - index.md
+  - worldbuilder.md
+  - game_master.md
+  - magician.md
+  - theatre_maker.md
